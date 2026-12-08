@@ -2,7 +2,7 @@
 
 A native Nintendo Switch homebrew port of **Psi-Ops: The Mindgate Conspiracy** (Original Xbox, 2004). The original x86 game code is statically recompiled to ARM64, so the game runs natively on the console — no emulator.
 
-**Current version: 0.1.0** · USA and Russian (Novy Disk) releases tested · Atmosphère + hbmenu required
+**Current version: 0.1.0** · USA and Russian (Novy Disk) releases supported · Atmosphère + hbmenu required
 
 [**Download the latest release**](../../releases/latest)
 
@@ -18,7 +18,7 @@ A native Nintendo Switch homebrew port of **Psi-Ops: The Mindgate Conspiracy** (
 ## Requirements
 
 - A Nintendo Switch with custom firmware (Atmosphère) and the Homebrew Menu (hbmenu).
-- Your own dumped **Original Xbox** disc image of Psi-Ops. Both the original USA release and the Russian "Novy Disk" release have been tested; other versions are untested.
+- Your own dumped **Original Xbox** disc image of Psi-Ops. Both the original USA release and the Russian "Novy Disk" release are supported; other versions are untested.
 - An SD card with at least **3.5 GB** free.
 - exFAT recommended. FAT32 also works — the 2.9 GB disc image fits under the 4 GB file-size limit.
 
@@ -67,16 +67,16 @@ The game keeps the standard Xbox control layout:
 
 ## Port settings
 
-Open the game's own **Options** screen and press **Y** to show the port's settings overlay. The overlay is currently in Russian:
+Open the game's own **Options** screen and press **Y** to show the port's settings overlay:
 
 | Overlay row | Meaning |
 | --- | --- |
-| ГАММА | Gamma / brightness |
-| АУРА СПОСОБНОСТЕЙ | Telekinesis aura (turning it off improves performance) |
-| ГИРОСКОП | Gyro aiming |
-| ЧУВСТВИТЕЛЬНОСТЬ ГИРО | Gyro sensitivity |
-| НИЖНИЙ ПРЕДЕЛ РАЗРЕШЕНИЯ | Dynamic-resolution floor |
-| ЛОГ ДИАГНОСТИКИ | Verbose diagnostic log |
+| GAMMA | Gamma / brightness |
+| TELEKINESIS AURA | Telekinesis aura (turning it off improves performance) |
+| GYRO AIMING | Gyro aiming |
+| GYRO SENSITIVITY | Gyro sensitivity |
+| RESOLUTION FLOOR | Dynamic-resolution floor |
+| DIAGNOSTIC LOG | Verbose diagnostic log |
 
 Settings are saved to `sdmc:/switch/psiops/psiops.toml` and apply immediately. You can also edit that file by hand; restart the game after manual changes.
 
@@ -111,7 +111,6 @@ Game progress is stored on the SD card under `sdmc:/switch/psiops/hdd`. Back up 
 
 - Internal 3D rendering is up to 1280×720. In docked mode the image is upscaled to 1080p, not rendered natively at 1080p.
 - The first launch stutters while GPU shaders are compiled; the cache makes subsequent launches smooth.
-- The port's settings overlay is currently Russian-only.
 - Only the original Xbox version is supported — not the PC or PlayStation 2 releases.
 
 ## FAQ
