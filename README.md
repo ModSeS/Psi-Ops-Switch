@@ -8,6 +8,13 @@ A native Nintendo Switch homebrew port of **Psi-Ops: The Mindgate Conspiracy** (
 
 > **You must own the game.** This project does not include the game, its disc image, or any game assets. You need your own legally obtained copy of the Original Xbox release.
 
+## Quick start
+
+1. Download `PsiOps-Switch-v0.1.0.nro` from [Releases](../../releases/latest).
+2. Copy it to your SD card as `sdmc:/switch/psiops/PsiOps-Switch-v0.1.0.nro`.
+3. Copy your own Xbox disc image next to it as `sdmc:/switch/psiops/game.iso`.
+4. Launch the NRO from hbmenu.
+
 ## Requirements
 
 - A Nintendo Switch with custom firmware (Atmosphère) and the Homebrew Menu (hbmenu).
