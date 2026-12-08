@@ -144,7 +144,6 @@ Generated game code, disc images, shader caches and build outputs are not part o
 ## Credits
 
 - **Original game:** Midway Amusement Games, 2004.
-- **Russian localization:** «Вектор», 2004. Russian voice-over: «Новый Диск», 2005. Russian voice port for the Xbox original: Smith1395 (Ildar Kamaletdinov), 2026.
 - **XboxXBERecomp:** TGP482.
 - **PC static recompilation:** AnthonyP85 and contributors.
 - **Nintendo Switch port:** ModSeS, 2026.
