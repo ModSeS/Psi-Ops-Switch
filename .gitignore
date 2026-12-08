@@ -1,0 +1,28 @@
+# Release/documentation repository: keep the local game and build trees out of git.
+/game/
+/reference/
+/screenshots/
+/docs/
+/psiops-ru.iso
+*.iso
+*.xiso.iso
+*.xbe
+
+# Build artifacts and release staging
+/dist/
+/out/
+build/
+*.nro
+*.elf
+*.nacp
+
+# Logs and caches
+/logs/
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
