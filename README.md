@@ -6,7 +6,7 @@ A native Nintendo Switch homebrew port of **Psi-Ops: The Mindgate Conspiracy** (
 
 [**Download the latest release**](../../releases/latest)
 
-> **You must own the game.** This project does not include the game, its disc image, or any game assets. You need your own legally obtained copy of the Original Xbox release.
+> **You must own the game.** This project does not include the game, its disc image, or any game data files. You need your own legally obtained copy of the Original Xbox release.
 
 ## Quick start
 
@@ -116,7 +116,7 @@ Game progress is stored on the SD card under `sdmc:/switch/psiops/hdd`. Back up 
 ## FAQ
 
 **Does the release include the game?**  
-No. The repository and release contain no disc image, no `default.xbe`, and no original game assets. You must supply your own copy.
+No. The repository and release contain no disc image, no `default.xbe`, and no game data files. You must supply your own copy.
 
 **Is this an emulator?**  
 No. The game's x86 code is statically recompiled to native ARM64 and runs directly on the console, with a reimplementation of the Xbox kernel, Direct3D 8, and DirectSound APIs.
@@ -135,6 +135,12 @@ It runs on Switch consoles that can run Atmosphère homebrew. Use custom firmwar
 - Shader cache: `sdmc:/switch/psiops/shaders/g3`.
 - Logs: `sdmc:/switch/psiops/logs/` (the last 30 launches are kept).
 
+## Source code
+
+The Switch host layer, the XboxXBERecomp SDK snapshot, the recompiler config and the patches against upstream are in [`source/`](source/). To build the NRO from your own executable, follow [`source/BUILDING.md`](source/BUILDING.md).
+
+Generated game code, disc images, shader caches and build outputs are not part of the repository.
+
 ## Credits
 
 - **Original game:** Midway Amusement Games, 2004.
@@ -146,5 +152,7 @@ It runs on Switch consoles that can run Atmosphère homebrew. Use custom firmwar
 ## Legal
 
 This is an independent, non-commercial preservation project. It is not affiliated with, endorsed by, or sponsored by Midway Games, Warner Bros. Interactive Entertainment, Nintendo, Microsoft, or any other rights holder.
+
+The port source is distributed under GPL-2.0-or-later with the Runtime Upscaler Plugin Exception; see [`LICENSE`](LICENSE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). The XboxXBERecomp SDK is MIT-licensed.
 
 Psi-Ops: The Mindgate Conspiracy and all related trademarks, characters, audio, video, and artwork are the property of their respective owners. No original game files are distributed here. You are responsible for obtaining the game legally and for complying with the laws of your country. Use custom firmware and homebrew at your own risk.
